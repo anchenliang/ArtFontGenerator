@@ -1,0 +1,1 @@
+<li> <span>[field:pubdate function="GetDateTimeMK(@me)"/]</span><a href="[field:arcurl/]" target="_blank">[field:title/]</a></li>

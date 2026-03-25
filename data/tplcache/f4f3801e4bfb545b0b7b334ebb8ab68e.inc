@@ -1,0 +1,1 @@
+<option vid="[field:id/]" value="[field:title/][field:shorttitle/]">[field:title/]</option>

@@ -1,0 +1,51 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset={dede:global.cfg_soft_lang/}" />
+<title>{dede:field.title/}_{dede:global.cfg_webname/}</title>
+<meta name="keywords" content="{dede:field name='keywords'/}" />
+<meta name="description" content="{dede:field name='description' function='html2text(@me)'/}" />
+    <script type="text/javascript" src="/style/jquery-1.7.1.min.js"></script>
+    <link href="/style/ziti.css" rel="stylesheet" type="text/css" />
+    <link href="/style/common.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>    
+    <div id="menu_contain">
+        <div id="menu_wrapper">
+            <div class="navbar_left">
+                <div class="navbar">
+                    <ul class="nav ziticolor">
+                        <li class="nav_item active" id="nav_fenjie"><a href='{dede:global.cfg_cmsurl/}/'>首页</a></li>
+        {dede:channel type='top' row='11' currentstyle="<li class='nav_item '><a href='~typelink~' ~rel~>~typename~</a></li>"}
+                        <li class="nav_item " id="Li[field:typeid/]"><a href="[field:typeurl/]">[field:typename/]</a></li>
+        {/dede:channel}
+
+                    </ul>
+                </div>
+            </div>
+            <div class="clear">
+            </div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="box2">
+            <div class="banner_tit">
+                <span class="title">字体列表
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="info-one">
+                <ul>
+                    {dede:arclist typeid='1,2,3,4,5,6,7,8,9,10' row='2000' orderway='asc'}
+                        <li style="float:left;width:300px;"><a target="_blank" href="[field:arcurl/]">[field:title/]</a></li>
+                    {/dede:arclist}
+                </ul>
+                <div class="clear"></div>
+            </div>  
+            <div class="clear"></div>
+        </div>        
+{dede:include filename="footer.htm"/}
+</body>
+</html>

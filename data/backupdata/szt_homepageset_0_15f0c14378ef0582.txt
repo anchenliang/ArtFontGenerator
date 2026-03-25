@@ -1,0 +1,1 @@
+INSERT INTO `szt_homepageset` VALUES('nezti/index.htm','../index.html','1');

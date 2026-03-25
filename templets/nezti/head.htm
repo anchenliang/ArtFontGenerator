@@ -1,0 +1,220 @@
+    <link href="/style/common.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="/style/jquery-1.7.1.min.js"></script>
+    <link href="/style/ziti.css" rel="stylesheet" type="text/css" />    
+    <script type="text/javascript" src="/style/jquery.cookie.js"></script>
+    <script type="text/javascript" src="/style/ziti.js"></script>
+</head>
+
+<body>    
+    <div class="alert_coll_page none" id="alert_coll_page">
+        <div class="alert_coll_bg">
+        </div>
+        <div class="alert_coll">
+            <div class="modal_header">
+                <input type="hidden" id="hidmyId" value="" />
+                <button type="button" class="close" id="alert_coll_colse">
+                    <span>×</span></button>
+                <span class="modal_title" id="myModalLabel">
+                    选取文字的颜色
+                </span>
+            </div>
+            <div class="modal_body">
+                <div>
+                    <ul class="pickerTable" id="pickerTable">
+                        <li style="background: #ff0000" hx="#ff0000"></li>
+                        <li style="background: #ff0ff0" hx="#ff0ff0"></li>
+                        <li style="background: #0f00f0" hx="#0f00f0"></li>
+                        <li style="background: #0ff0ff" hx="#0ff0ff"></li>
+                        <li style="background: #00f00f" hx="#00f00f"></li>
+                        <li style="background: #f0ff0f" hx="#f0ff0f"></li>
+                        <li style="background: #ffffff" hx="#ffffff"></li>
+                        <li style="background: #ebebeb" hx="#ebebeb"></li>
+                        <li style="background: #e1e1e1" hx="#e1e1e1"></li>
+                        <li style="background: #d7d7d7" hx="#d7d7d7"></li>
+                        <li style="background: #cccccc" hx="#cccccc"></li>
+                        <li style="background: #c2c2c2" hx="#c2c2c2"></li>
+                        <li style="background: #b7b7b7" hx="#b7b7b7"></li>
+                        <li style="background: #acacac" hx="#acacac"></li>
+                        <li style="background: #a0a0a0" hx="#a0a0a0"></li>
+                        <li style="background: #959595" hx="#959595"></li>
+                        <li style="background: #ee1d24" hx="#ee1d24"></li>
+                        <li style="background: #fff100" hx="#fff100"></li>
+                        <li style="background: #00a650" hx="#00a650"></li>
+                        <li style="background: #00aeef" hx="#00aeef"></li>
+                        <li style="background: #2f3192" hx="#2f3192"></li>
+                        <li style="background: #ed008c" hx="#ed008c"></li>
+                        <li style="background: #898989" hx="#898989"></li>
+                        <li style="background: #7d7d7d" hx="#7d7d7d"></li>
+                        <li style="background: #707070" hx="#707070"></li>
+                        <li style="background: #626262" hx="#626262"></li>
+                        <li style="background: #555555" hx="#555555"></li>
+                        <li style="background: #464646" hx="#464646"></li>
+                        <li style="background: #363636" hx="#363636"></li>
+                        <li style="background: #262626" hx="#262626"></li>
+                        <li style="background: #111111" hx="#111111"></li>
+                        <li style="background: #000000" hx="#000000"></li>
+                        <li style="background: #f7977a" hx="#f7977a"></li>
+                        <li style="background: #fbad82" hx="#fbad82"></li>
+                        <li style="background: #fdc68c" hx="#fdc68c"></li>
+                        <li style="background: #fff799" hx="#fff799"></li>
+                        <li style="background: #c6df9c" hx="#c6df9c"></li>
+                        <li style="background: #a4d49d" hx="#a4d49d"></li>
+                        <li style="background: #81ca9d" hx="#81ca9d"></li>
+                        <li style="background: #7bcdc9" hx="#7bcdc9"></li>
+                        <li style="background: #6ccff7" hx="#6ccff7"></li>
+                        <li style="background: #7ca6d8" hx="#7ca6d8"></li>
+                        <li style="background: #8293ca" hx="#8293ca"></li>
+                        <li style="background: #8881be" hx="#8881be"></li>
+                        <li style="background: #a286bd" hx="#a286bd"></li>
+                        <li style="background: #bc8cbf" hx="#bc8cbf"></li>
+                        <li style="background: #f49bc1" hx="#f49bc1"></li>
+                        <li style="background: #f5999d" hx="#f5999d"></li>
+                        <li style="background: #f16c4d" hx="#f16c4d"></li>
+                        <li style="background: #f68e54" hx="#f68e54"></li>
+                        <li style="background: #fbaf5a" hx="#fbaf5a"></li>
+                        <li style="background: #fff467" hx="#fff467"></li>
+                        <li style="background: #acd372" hx="#acd372"></li>
+                        <li style="background: #7dc473" hx="#7dc473"></li>
+                        <li style="background: #39b778" hx="#39b778"></li>
+                        <li style="background: #16bcb4" hx="#16bcb4"></li>
+                        <li style="background: #00bff3" hx="#00bff3"></li>
+                        <li style="background: #438ccb" hx="#438ccb"></li>
+                        <li style="background: #5573b7" hx="#5573b7"></li>
+                        <li style="background: #5e5ca7" hx="#5e5ca7"></li>
+                        <li style="background: #855fa8" hx="#855fa8"></li>
+                        <li style="background: #a763a9" hx="#a763a9"></li>
+                        <li style="background: #ef6ea8" hx="#ef6ea8"></li>
+                        <li style="background: #f16d7e" hx="#f16d7e"></li>
+                        <li style="background: #ee1d24" hx="#ee1d24"></li>
+                        <li style="background: #f16522" hx="#f16522"></li>
+                        <li style="background: #f7941d" hx="#f7941d"></li>
+                        <li style="background: #fff100" hx="#fff100"></li>
+                        <li style="background: #8fc63d" hx="#8fc63d"></li>
+                        <li style="background: #37b44a" hx="#37b44a"></li>
+                        <li style="background: #00a650" hx="#00a650"></li>
+                        <li style="background: #00a99e" hx="#00a99e"></li>
+                        <li style="background: #00aeef" hx="#00aeef"></li>
+                        <li style="background: #0072bc" hx="#0072bc"></li>
+                        <li style="background: #0054a5" hx="#0054a5"></li>
+                        <li style="background: #2f3192" hx="#2f3192"></li>
+                        <li style="background: #652c91" hx="#652c91"></li>
+                        <li style="background: #91278f" hx="#91278f"></li>
+                        <li style="background: #ed008c" hx="#ed008c"></li>
+                        <li style="background: #ee105a" hx="#ee105a"></li>
+                        <li style="background: #9d0a0f" hx="#9d0a0f"></li>
+                        <li style="background: #a1410d" hx="#a1410d"></li>
+                        <li style="background: #a36209" hx="#a36209"></li>
+                        <li style="background: #aba000" hx="#aba000"></li>
+                        <li style="background: #588528" hx="#588528"></li>
+                        <li style="background: #197b30" hx="#197b30"></li>
+                        <li style="background: #007236" hx="#007236"></li>
+                        <li style="background: #00736a" hx="#00736a"></li>
+                        <li style="background: #0076a4" hx="#0076a4"></li>
+                        <li style="background: #004a80" hx="#004a80"></li>
+                        <li style="background: #003370" hx="#003370"></li>
+                        <li style="background: #1d1363" hx="#1d1363"></li>
+                        <li style="background: #450e61" hx="#450e61"></li>
+                        <li style="background: #62055f" hx="#62055f"></li>
+                        <li style="background: #9e005c" hx="#9e005c"></li>
+                        <li style="background: #9d0039" hx="#9d0039"></li>
+                        <li style="background: #790000" hx="#790000"></li>
+                        <li style="background: #7b3000" hx="#7b3000"></li>
+                        <li style="background: #7c4900" hx="#7c4900"></li>
+                        <li style="background: #827a00" hx="#827a00"></li>
+                        <li style="background: #3e6617" hx="#3e6617"></li>
+                        <li style="background: #045f20" hx="#045f20"></li>
+                        <li style="background: #005824" hx="#005824"></li>
+                        <li style="background: #005951" hx="#005951"></li>
+                        <li style="background: #005b7e" hx="#005b7e"></li>
+                        <li style="background: #003562" hx="#003562"></li>
+                        <li style="background: #002056" hx="#002056"></li>
+                        <li style="background: #0c004b" hx="#0c004b"></li>
+                        <li style="background: #30004a" hx="#30004a"></li>
+                        <li style="background: #4b0048" hx="#4b0048"></li>
+                        <li style="background: #7a0045" hx="#7a0045"></li>
+                        <li style="background: #7a0026" hx="#7a0026"></li>
+                    </ul>
+                </div>
+                <div class="mb15 mt10">
+                    <div class="left">
+                        <div class="input-group-addon left">自定义颜色</div>
+                        <input id="myColor" type="text" value="" style="width:150px;" class="form-control zititext" />
+                        <div class="clear"></div>
+                    </div>
+                    
+                    <div class="clear"></div>
+                </div>
+                <div class="clear"></div>
+                <div class="modal_footer">
+                    <button type="button" class="btn_4" id="setColor">确定</button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    
+    
+    
+    <div id="menu_contain">
+        <div id="menu_wrapper">
+            <div class="navbar_left">
+                <div class="navbar">
+                    <ul class="nav ziticolor">
+                        <li class="nav_item active" id="nav_fenjie"><a href='{dede:global.cfg_cmsurl/}/'>首页</a></li>
+        {dede:channel type='top' row='11' currentstyle="<li class='nav_item '><a href='~typelink~' ~rel~>~typename~</a></li>"}
+                        <li class="nav_item " id="Li[field:typeid/]"><a href="[field:typeurl/]">[field:typename/]</a></li>
+        {/dede:channel}
+		
+
+                    </ul>
+                </div>
+            </div>
+            <div class="clear">
+            </div>
+        </div>
+    </div>
+<script>
+
+
+$(document).ready(function(){
+    if($.cookie("yishuziContent2")!=null){        
+      var intext = $.cookie('yishuziContent2');
+      var bgys = $.cookie('yishuziBgColor');
+      var cut = $.cookie('yishuziCuTi');
+      var gao = $.cookie('yishuziHeight');
+      var xuanz = $.cookie('yishuziJiaoDu');
+      var ztdx = $.cookie('yishuziPX');
+      var tpx = $.cookie('yishuziShangJu');
+      var touy = $.cookie('yishuziTouYing');
+      var kuan = $.cookie('yishuziWidth');
+      var font = '{dede:field.shorttitle/}';
+      if(!font){
+        var font = $.cookie('yishuziZiTi');
+      }else{
+        var font = '{dede:field.shorttitle/}';
+      }
+      var fontys = $.cookie('yishuziZiTiColor');
+      var lpx = $.cookie('yishuziZuoJu');
+	  
+	  var intext2 = TransferString(intext);
+
+      var url = "/make/?text=" + intext2 + "&font=" + font + "&size=" + ztdx + "&ztys=" + fontys + "&bjys=" + bgys + "&touying=" + touy + "&jiacu=" + cut + "&jiaodu=" + xuanz + "&lpx=" + lpx + "&tpx=" + tpx + "&width=" + kuan + "&height=" + gao;
+
+
+        $("#userImg").attr("src", url);
+        $("#content").text(intext);
+
+    };
+});
+</script>
+
+    <div class="main">
+        <div class="box2">
+            <div class="banner_tit">
+                <span class="title">请在下面输入文字后点击生成艺术字 刀客源码网https://www.dkewl.com/
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="info-one">
+                <div id="userImgDiv">

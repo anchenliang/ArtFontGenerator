@@ -1,0 +1,103 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset={dede:global.cfg_soft_lang/}" />
+<title>{dede:global.cfg_webname/}</title>
+<meta name="keywords" content="{dede:global.cfg_keywords/}" />
+<meta name="description" content="{dede:global.cfg_description/}" />
+{dede:include filename="head.htm"/}
+                <img src="/make/?text=%E8%AF%B7%E8%BE%93%E5%85%A5%EF%BC%81&font=10001.ttf&size=40&jiaodu=0&bjys=FFFFFF&ztys=000000" id="userImg" />                    
+                </div>
+                <div class="db_shortcomlist mt15">
+                    <div class="textarea foucs" id="comment_tea_rong">
+                        <div>
+                            <textarea class="colorA5 comment_tea2" id="content">请输入！</textarea>
+                            <i></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt10">
+                    <div class="left wid355">
+                        <div class="left wid355">
+                            <div class="input-group-addon left">字体</div>
+                            <input type="hidden" id="hidZiTi" value="" />
+                            <input type="hidden" id="hidType" value="1" />
+                            <select name="ziti" id="ziti" class="form-control zitiselect">
+{dede:arclist typeid='1' row='100' orderby='id' orderway='asc'}
+                        <option vid="[field:id/]" value="[field:shorttitle/]">[field:title/]</option>
+{/dede:arclist}  
+{dede:include filename="intext.htm"/}
+
+        <div class="box2 mt20">
+            <div class="banner_tit">
+                <span class="title">字体预览 . 点击快速转换刀客源码网 https://www.dkewl.com/
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="info-one">
+                
+                <div class="zitilist mb35">
+                    <ul>
+                    {dede:arclist typeid='1' row='100' orderby='id' orderway='asc'}
+                        <li onclick="selectZiTi('[field:shorttitle/]',[field:id/])">
+                            <img src="[field:litpic/]" alt="[field:title/]" />
+                            <p>[field:title/]</p>
+                        </li>
+                    {/dede:arclist}                        
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                
+            </div>
+        </div>
+        <div class="box2 mt20">
+            <div class="banner_tit">
+                <span class="title">最新字体
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="info-one">
+                
+                <div class="zitilist mb35">
+                    <ul>
+                    {dede:arclist typeid='1,2,3,4,5,6,7,8,9,10' row='20' orderby='id'}
+                        <li onclick="selectZiTi('[field:shorttitle/]',[field:id/])">
+                            <img src="[field:litpic/]" alt="[field:title/]" />
+                            <p>[field:title/]</p>
+                        </li>
+                    {/dede:arclist}                        
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                
+            </div>
+        </div>
+<div class="box2 mt20">
+            <div class="banner_tit">
+                <span class="title">最新资讯
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="newslist wb">
+                <ul>
+                    {dede:arclist typeid='12' row='20' col='2'}
+                    <li> <span>[field:pubdate function="GetDateTimeMK(@me)"/]</span><a href="[field:arcurl/]" target="_blank">[field:title/]</a></li>
+                    {/dede:arclist}                        
+                </ul>
+                <div class="clear"></div>             
+            </div>
+        </div>
+        
+    <div class="youqinglink">
+        <div class="youqing">
+                <p style="text-align:left;">
+                    <span style="color:#444444;">友情链接：</span>
+                    {dede:flink type='textall' row='24'}
+                    <span><a href="https://www.mbx0.com/" class="mr-2" target="_blank">墨白社区</a>[field:link /]</span>
+                    {/dede:flink}
+                </p>
+        </div>
+    </div>
+{dede:include filename="footer.htm"/}
+</body>
+</html>

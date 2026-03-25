@@ -1,0 +1,95 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset={dede:global.cfg_soft_lang/}" />
+<title>{dede:field.title/}_{dede:global.cfg_webname/}</title>
+<meta name="keywords" content="{dede:field name='keywords'/}" />
+<meta name="description" content="{dede:field name='description' function='html2text(@me)'/}" />
+    <link href="/style/common.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="/style/jquery-1.7.1.min.js"></script>
+    <link href="/style/ziti.css" rel="stylesheet" type="text/css" />    
+    <script type="text/javascript" src="/style/jquery.cookie.js"></script>
+    <script type="text/javascript" src="/style/ziti.js"></script>
+</head>
+<body>    
+    <div id="menu_contain">
+        <div id="menu_wrapper">
+            <div class="navbar_left">
+                <div class="navbar">
+                    <ul class="nav ziticolor">
+                        <li class="nav_item active" id="nav_fenjie"><a href='{dede:global.cfg_cmsurl/}/'>首页</a></li>
+        {dede:channel type='top' row='11' currentstyle="<li class='nav_item '><a href='~typelink~' ~rel~>~typename~</a></li>"}
+                        <li class="nav_item " id="Li[field:typeid/]"><a href="[field:typeurl/]">[field:typename/]</a></li>
+        {/dede:channel}
+		
+
+                    </ul>
+                </div>
+            </div>
+            <div class="clear">
+            </div>
+        </div>
+    </div>
+
+
+    <div class="main">
+        <div class="newsbox">
+		<div class="newsleft">
+            <div class="banner_tit">
+                <span class="title"><strong>当前位置:</strong> {dede:field name='position'/}
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="newslist" style="min-height: 600px;">
+                <ul>
+				{dede:list pagesize='20'}
+				<li><span>[field:pubdate function="GetDateTimeMK(@me)"/]</span><a href="[field:arcurl/]" target="_blank">[field:title/]</a></li>
+				{/dede:list}				
+				</ul>
+                <div class="clear"></div> 				
+            </div>
+			<div class="fenye">
+				      <ul>
+					     {dede:pagelist listitem="info,index,end,pre,next,pageno,option" listsize="5"/}
+					  </ul>
+					  <div class="clear"></div>
+			</div>
+		</div>
+		<div class="newsright">
+            <div class="banner_tit">
+                <span class="title"><strong>最新字体</strong> 
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="info-list">
+			<ul style="text-align: center;">
+                {dede:arclist  flag='' typeid='1,2,3,4,5,6,7,8,9,10' row='5' col='' titlelen='80' infolen='' imgwidth='' imgheight='' listtype='' orderby='' keyword='' }
+                        <li onclick="selectZiTi('[field:shorttitle/]',[field:id/])">
+                            <img src="[field:litpic/]" alt="[field:title/]" />
+                            <p>[field:title/]</p>
+                        </li>
+                {/dede:arclist}
+			</ul>
+                <div class="clear"></div> 
+            </div>
+			<div class="clear h10"></div> 
+			<div class="banner_tit">
+                <span class="title"><strong>最新资讯</strong> 
+                <span class="right mr20 t16"></span>
+            </span>
+            </div>
+            <div class="info newslist">
+			<ul>
+                {dede:arclist  flag='' typeid='12' row='6' col='' titlelen='80' infolen='' imgwidth='' imgheight='' listtype='' orderby='' keyword='' }
+                <li><a href="[field:arcurl/]" target="_blank">[field:title/]</a></li>
+                {/dede:arclist}
+			</ul>
+                <div class="clear"></div> 
+            </div>
+		</div>
+</div>
+
+		<div class="clear"  style="padding-bottom:30px;"></div>
+{dede:include filename="footer.htm"/}
+</body>
+</html>
